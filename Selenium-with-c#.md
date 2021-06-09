@@ -6,4 +6,4 @@ Welcome to the Selenium with c#
             DateTime y = DateTime.Today;
             query.SendKeys(y.ToString());
             new WebDriverWait(driver, TimeSpan.FromSeconds(5)).Until(ExpectedConditions.ElementToBeClickable(By.ClassName("rcToday"))).Click();
-           }
+            }
